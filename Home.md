@@ -15,7 +15,8 @@
   </html>
 
 3. HTML attributes:
-     a)link, defines in <a>, example: <a href="www.google.com">refer google </a>
+
+     a)link, defines in <a></a>, example: <a href="www.google.com">refer google </a>
 
      b)alt, defines alternative text for an image.
 
@@ -24,9 +25,12 @@
      d)style, defines style attributes in HTML, format is style="property:value", property is CSS property,value is CSS value.  
 
 4. HTML elements:
+
    a) <br>, is an empty elements which has no ending tag used for breaking a line.
+
    b) formatting elements, to defines text format like bold text, emphasized text, marked text, etc. The format is  
     <p><b>bold text</b></p>, formatting elements defined in <p>.
+
    c) quote sentence goes in <q></q> 
 
 5. HTML comments, <!-- comment is here -->
