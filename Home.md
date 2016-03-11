@@ -15,10 +15,13 @@
   </html>
 
 3. HTML attributes:
-  a)link, defines in <a>, example: <a href="www.google.com">refer google </a>
-  b)alt, defines alternative text for an image.
-  c)src, defines the source of an image.
-  d)style, defines style attributes in HTML, format is style="property:value", property is CSS property,value is     CSS value.  
+     a)link, defines in <a>, example: <a href="www.google.com">refer google </a>
+
+     b)alt, defines alternative text for an image.
+
+     c)src, defines the source of an image.
+
+     d)style, defines style attributes in HTML, format is style="property:value", property is CSS property,value is CSS value.  
 
 4. HTML elements:
    a) <br>, is an empty elements which has no ending tag used for breaking a line.
