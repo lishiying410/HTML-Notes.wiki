@@ -2,17 +2,17 @@
 
 2.The basic structure of HTML code, only the content in body tag will be showed by browser, head part provides information about the documents.
 
-<!DOCTYPE html>
-  <html>
-    <head>
-      <title>Page Title</title>
-    </head>
+`<!DOCTYPE html>`
+  `<html>`
+    `<head>`
+      `<title>Page Title</title>`
+    `</head>`
 
-    <body>
-      <h1>My first heading</h1>
-      <p>My first paragraph</p>
-    </body>
-  </html>
+    `<body>`
+      `<h1>My first heading</h1>`
+      `<p>My first paragraph</p>`
+    `</body>`
+  `</html>`
 
 
 3. HTML attributes:
