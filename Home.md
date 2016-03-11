@@ -14,6 +14,7 @@
     </body>
   </html>
 
+
 3. HTML attributes:
 
      a)link, defines in <a></a>, example: <a href="www.google.com">refer google </a>
@@ -23,6 +24,7 @@
      c)src, defines the source of an image.
 
      d)style, defines style attributes in HTML, format is style="property:value", property is CSS property,value is CSS value.  
+
 
 4. HTML elements:
 
