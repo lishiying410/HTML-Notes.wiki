@@ -48,3 +48,94 @@ The **basic structure** of HTML code, only the content in body tag will be showe
     class attributes in HTML elements, to define a style for a special type of elements.
 
 **HTML links**, `<a href="www.google.com" target="_blank"> open google</a>`, the **target** attribute defines where to open the linked documents. _blank means open the linked document in a new tab or window, can also be "_self" which is the default one 
+
+**HTML table**,the example code of HTML table:
+
+`<table>`
+
+ `<tr>`
+  `<th>name</th>`
+  `<th>species</th>`
+ `</tr>`
+
+  `<tr>`
+    `<td>tracy</td>`
+    `<td>poodle</td>`
+  `</tr>`
+
+  `<tr>`
+     `<td>foxy</td>`
+     `<td>husky</td>`
+  `</tr>`
+
+  `<tr>`
+      `<td>simba</td>`
+      `<td>fixed</td>`
+ `</tr>`
+`</table>`
+
+
+<table>
+
+ <tr>
+  <th>name</th>
+  <th>species</th>
+ </tr>
+
+  <tr>
+    <td>tracy</td>
+    <td>poodle</td>
+  </tr>
+
+  <tr>
+     <td>foxy</td>
+     <td>husky</td>
+  </tr>
+
+  <tr>
+      <td>simba</td>
+      <td>fixed</td>
+ </tr>
+</table>
+
+
+different attributes in HTML table:
+
+  **border** attribute, defines border of a table;
+
+  **border-collapse** attribute, collapse th,td and table border into one border；
+
+  **padding** attribute, defines the space of each cell elements and its border；
+
+  **colspan** attribute, make one cell span more than one column;
+
+  **rowspan** attribute,make one cell span more than one row
+
+
+HTML **block level** elements, starts with new line, **takes up full width** as available, stretch out from left to right as far as it can:
+    `<div>`， used as a container for other HTML elements
+
+    `<h1>-<h6>`
+
+    `<p>`
+
+    `<form>`
+
+HTML **inline level** element, doesn't start with a new line, and only take up as much width as possible:
+
+     `<span>`, used as a container for some text(compare it with `<div>`)
+
+     `<a>`
+
+     `<img>`
+
+
+HTML **iframe**, is used to display a web page inside a web page. The format is:
+
+   ` <iframe src="http://www.w3schools.com/" width="200" height="200"></iframe>`
+   
+
+**Javascript** in HTML, defined in `<script></script> `, the `<script>` can either contains js statement or points to an external JS file.
+
+
+The **`<noscript>`** tag in HTML, is displayed only when script is not supported or disabled in user browser,`<noscript>` can contains all elements in HTML `<body>` element.
