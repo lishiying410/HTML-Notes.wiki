@@ -14,7 +14,7 @@
     `</body>`
   `</html>`
 
- 3. HTML attributes:
+3. HTML attributes:
 
    a)link, defines in <a></a>, example: <a href="www.google.com">refer google </a>
 
@@ -24,8 +24,7 @@
 
    d)style, defines style attributes in HTML, format is style="property:value", property is CSS property,value is CSS value.  
 
-
- 4. HTML elements:
+4. HTML elements:
 
     a) <br>, is an empty elements which has no ending tag used for breaking a line.
 
