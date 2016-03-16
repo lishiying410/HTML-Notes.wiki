@@ -1,6 +1,6 @@
 **HTML**(Hyper Text Markup Language) is a markup language for describing web documents.
 
-The **basic structure** of HTML code, only the content in body tag will be showed by browser, head part provides information about the documents.
+The **basic structure** of HTML code, only the content in body tag will be showed by browser. **Head** part provides information about the documents, is the container of metadata,metadata typically defines document title,style,link, script and other meta information. For example: `<title>` element in head defines the title of browser tab. Other tag like `<script>`, `<style>`, `<link>`
 
 `<!DOCTYPE html>`
   `<html>`
@@ -139,3 +139,40 @@ HTML **iframe**, is used to display a web page inside a web page. The format is:
 
 
 The **`<noscript>`** tag in HTML, is displayed only when script is not supported or disabled in user browser,`<noscript>` can contains all elements in HTML `<body>` element.
+
+
+
+HTML **entities**, reserved character in HTML must be replaced with entity characters.
+          
+  a) non-breaking space,  should be replaced by &nbsp; Non-breaking space is the space that will not break into a new line.
+
+
+  b) `>`, greater than, should be replaced by &gt;
+
+
+  c) `<`, less than, should be replaced by &lt;
+
+
+
+**URL，uniform resource locator**, web browser requests pages from server using URL.The format of URL is:
+
+   **scheme://prefix.domain:port/path/filename**
+
+   scheme: scheme is the type of internet service（most common is http）
+
+   prefix: defines the domain prefix(default for http is www)
+
+   domain: defines the internet domain name(ex: w3school.com)
+
+   port: defines the port number of the host(default host for http is 80)
+
+   path: defines a path at the servers(if omitted, is the root directory of the site)
+
+
+common url schemes:
+
+ **http**, hyper text transfer protocol, not encrypted
+
+ **https**: **secure** hyper text transfer protocol, encrypted 
+
+ **ftp**:  file transfer protocol,downloading/uploading files
