@@ -113,6 +113,7 @@ different attributes in HTML table:
 
 
 HTML **block level** elements, starts with new line, **takes up full width** as available, stretch out from left to right as far as it can:
+
     `<div>`， used as a container for other HTML elements
 
     `<h1>-<h6>`
