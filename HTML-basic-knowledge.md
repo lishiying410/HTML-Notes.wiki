@@ -177,3 +177,35 @@ common url schemes:
  **https**: **secure** hyper text transfer protocol, encrypted 
 
  **ftp**:  file transfer protocol,downloading/uploading files
+
+**`<input>`** is the most important element in HTML form, the sample code for HTML form is an below:
+
+`<form action="result.php" method="get">`
+
+  `First Name: <br>`
+
+  `<input type="text" name="firstname"><br>`
+
+  `Last Name: <br>`
+
+  `<input type="text" name="lastname"><br>`
+
+  ` <input type="submit" name="submit">`
+
+`</form>`
+
+
+  **Action** attribute in form defines the action to be performed when the form is submitted.
+
+  **Method** attribute defines the HTTP GET/POST request when submitting form to server. Get is the default method.
+
+  **Name** attribute is a required attribute for form input element,each input field must have name field, if not specified, the field will not be submitted be server.
+
+
+**GET VS POST?**
+   Use GET when the sending data is without sensitive data, when using GET, the data will be displayed in page address.
+
+   Use POST when the sending data is sensitive, the sending data will not be displayed in page address which offers better security.
+
+
+
