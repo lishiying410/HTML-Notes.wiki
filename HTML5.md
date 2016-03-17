@@ -23,7 +23,7 @@ HTML5 has defined 8 new semantic **block-level** elements, refer http://www.w3sc
 
 **header, section, footer,aside, nav, main, article, figure**
 
-We can also define our own HTML5 elements, like <sli></sli>, those new semantic block-level level are all `<div>` elements with different ids in HTML4.
+We can also define our own HTML5 elements, like `<sli></sli>`, those new semantic block-level level are all `<div>` elements with different ids in HTML4 before,since those semantic elements has been built in HTML5, we can delete our unnecessary css style code for those those semantic elements.
 
 `**<article>**`	      Defines an article
 
@@ -47,9 +47,10 @@ We can also define our own HTML5 elements, like <sli></sli>, those new semantic 
 
 `**<section>**`	      Defines a section in a document
 
-`**<summary>**`	      Defines a visible heading for a <details> element
+`**<summary>**`	      Defines a visible heading for a `<details>` element
 
 `**<time>**`	              Defines a date/time
+
 
 [How tomigrate HTML4 code to HTML5 code](http://www.w3schools.com/html/html5_migration.asp)
 
