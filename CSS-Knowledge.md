@@ -15,4 +15,12 @@ The format of CSS is: CSS selector { property1:value1; property2:value2;}
 
 
 CSS comment `/*put comment here*/`
+
+CSS **border**, it defines then style, width and color of a property's border.
+
+CSS **margin**, it sets size of white space **OUTSIDE** the border.
+
+CSS **padding**, it sets size of white space **between element content and element border**. 
+
+Css size unit conversion, the formula to convert from pixels to em is **pixels/16=em**.
     
