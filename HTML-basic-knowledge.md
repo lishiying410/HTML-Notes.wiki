@@ -49,6 +49,12 @@ The **basic structure** of HTML code, only the content in body tag will be showe
 
 **HTML links**, `<a href="www.google.com" target="_blank"> open google</a>`, the **target** attribute defines where to open the linked documents. _blank means open the linked document in a new tab or window, can also be "_self" which is the default one 
 
+**HTML list**, HTML has two different type of list, one is unordered list and one is ordered list.
+
+     a) unordered list `<ul>`, the list item in it are marked using bullets.
+  
+     b) ordered list `<ol>`, the list item in it are marked using numbers/letters.
+
 **HTML table**,the example code of HTML table:
 
 `<table>`
