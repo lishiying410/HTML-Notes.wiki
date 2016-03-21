@@ -41,7 +41,7 @@ The **basic structure** of HTML code, only the content in body tag will be showe
 
  **CSS style** in HTML has 3 different ways, refer http://www.w3schools.com/html/html_css.asp
   
-     a) Inline, use style attributes in HTML elements.
+     a) Inline, use style attributes in HTML elements（which has highest priority comparing to other two ways）.
      b) Internal, use <style> element in HTML <head> section.
      c) External, use one/more external CSS files.  
 
