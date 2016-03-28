@@ -22,5 +22,11 @@ CSS **margin**, it sets size of white space **OUTSIDE** the border.
 
 CSS **padding**, it sets size of white space **between element content and element border**. 
 
-Css size unit conversion, the formula to convert from pixels to em is **pixels/16=em**.
+CSS size unit conversion, the formula to convert from pixels to em is **pixels/16=em**.
+
+The total width and height of an element should calculate like this:
+
+**Total width=left margin+left border+left padding+content width+right padding+right border+right margin**
+
+**Total height=top margin+top border+top padding+content height+bottom padding+bottom border+bottom margin**
     
