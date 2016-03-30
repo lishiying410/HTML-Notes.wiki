@@ -4,14 +4,16 @@ The format of CSS is: CSS selector { property1:value1; property2:value2;}
 
 **CSS selector:**
  
-   1) element selector:  `p{color:red; text-align:center;}`, all `<p>` element will be selected.
+      1) element selector:  `p{color:red; text-align:center;}`, all `<p>` element will be selected.
 
-   2)id selector: `#param1{color:red;text-align:center}`, since id of an element should be unique in a web page, id selector(#id) is used to select an unique element.
+      2)id selector: `#param1{color:red;text-align:center}`, since id of an element should be unique in a web page, id selector(#id) is used to select an unique element.
 
-   3)class selector: .table{color:red;text-align:center}, select elements with specific class attributes. 
-    We can also specify only specific elements can be select, like: `p.news {color:red; text-align:center}`, only `<p> `element with class name "news" will be selected.
+      3)class selector: .table{color:red;text-align:center}, select elements with specific class attributes. 
+      We can also specify only specific elements can be select, like: `p.news {color:red; text-align:center}`, only `<p> `element with class name "news" will be selected.
 
-   4) group selector: `p,h1,h1{color:red;text-align:center}`
+      4) group selector, the format is element, element: `p,h1,h1{color:red;text-align:center}`
+
+      5) element element, for example, div p {}, means select all `<p>` inside `<div>`.
 
 
 CSS comment `/*put comment here*/`
