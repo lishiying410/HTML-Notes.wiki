@@ -2,17 +2,17 @@
 
 The **basic structure** of HTML code, only the content in body tag will be showed by browser. **Head** part provides information about the documents, is the container of metadata,metadata typically defines document title,style,link, script and other meta information. For example: `<title>` element in head defines the title of browser tab. Other tag like `<script>`, `<style>`, `<link>`
 
-`<!DOCTYPE html>`
-  `<html>`
-    `<head>`
-      `<title>Page Title</title>`
-    `</head>`
+``<!DOCTYPE html>``
+  ``<html>``
+    ``<head>``
+      ``<title>Page Title</title>``
+    ``</head>``
 
-    `<body>`
-      `<h1>My first heading</h1>`
-      `<p>My first paragraph</p>`
-    `</body>`
-  `</html>`
+    ``<body>``
+      ``<h1>My first heading</h1>``
+      ``<p>My first paragraph</p>``
+    ``</body>``
+  ``</html>``
 
 
   **HTML attributes**,examples:
