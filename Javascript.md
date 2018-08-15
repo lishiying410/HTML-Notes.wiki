@@ -8,3 +8,7 @@ JS String:
 
    `// (x == y) is true because x and y have equal values`
    `// (x === y) is false because x and y have different types (string and object)`
+
+3. String methods:
+    indexOf(), find the index of the **first** occurrence of a specific text in string.
+    lastIndexOf(), find the index of the **last** occurrence of a specific text in a string. 
