@@ -1,7 +1,7 @@
-JS String:
+**JS String:**
  1. When meeting special characters use backslash(\) escape character to turn special character into string character. Eg, backslash ' will result in ', backslash " will result in ", backslash \ will result in \.
 
-2. String can be objects.
+ 2. String can be objects.
 
 `   var x = "John";             `
    `var y = new String("John");`
@@ -9,7 +9,7 @@ JS String:
    `// (x == y) is true because x and y have equal values`
    `// (x === y) is false because x and y have different types (string and object)`
 
-3. String methods, **all string methods return a new string, they don't modify existing strings**:
+ 3. String methods, **all string methods return a new string, they don't modify existing strings**:
 
     indexOf(), find the index of the **first** occurrence of a specific text in string.
 
@@ -21,4 +21,11 @@ JS String:
 
     For replacing string content, replace(contentNeedToBeReplaced, new content)
 
-    concat()
+    For extracting string characters, charAt(position) returns the character at specific position, charCodeAt(position) returns the unicode of the character at specific position.
+
+    Concert String to Array, split(separator)
+
+**JS Array:**, is Object
+   var newArray= [item1,item2,item3,...];
+
+   Convert array to string, array.toString().
