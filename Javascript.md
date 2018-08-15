@@ -10,5 +10,9 @@ JS String:
    `// (x === y) is false because x and y have different types (string and object)`
 
 3. String methods:
+
     indexOf(), find the index of the **first** occurrence of a specific text in string.
+
+    search(), also search for text in a string like indexOf(), the difference is search() can take regular expression as parameter, and indexOf() can take the 2nd parameter which is the start searching position. 
+
     lastIndexOf(), find the index of the **last** occurrence of a specific text in a string. 
