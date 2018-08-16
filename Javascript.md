@@ -25,8 +25,27 @@
 
     Convert String to Array, split(separator)
 
-**JS Array:** is Object
+**JS Array** 
 
-   var newArray= [item1,item2,item3,...];
+   1. JS Array is Object, the way to create an array: var newArray= [item1,item2,item3,...];
 
-   Convert array to string, array.toString().
+   2. Array Methods
+      Convert array to string, array.toString().
+
+      pop items out of an array, pop(), removes the **last** item of the array
+
+      shift(), remove the **first** item in an array, all other items will have one lower index.
+
+      unshift(), add an element to the array **at beginning**. 
+
+      push item inside an array, push(), add an item to the array **at the end**
+
+      Add new items in an array, splice(param1, param2, param3), param1 is where new items should be added, params is how many items should be removed, param3 is the new elements needs to be added. So, when the params doesn't exist, this function can be used to remove elements in an array.
+
+      Merge arrays, array1.concat(array2, array3,...);
+
+      Slice out a piece of array to a new array, slice(startIndex,endIndex), **endIndex is not included**. and endIndex is optional. 
+
+      
+  
+      
