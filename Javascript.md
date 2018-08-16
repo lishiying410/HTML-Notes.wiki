@@ -25,7 +25,8 @@
 
     Convert String to Array, split(separator)
 
-**JS Array:**, is Object
+**JS Array:** is Object
+
    var newArray= [item1,item2,item3,...];
 
    Convert array to string, array.toString().
