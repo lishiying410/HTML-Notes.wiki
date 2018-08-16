@@ -1,5 +1,5 @@
 **JS String:**
- 1. When meeting special characters use backslash escape character to turn special character into string character. Eg, backslash ' will result in ', backslash " will result in ", backslash \ will result in \.
+ 1. When meeting special characters use backslash escape character to turn special character into string character. Eg, backslash `\'` will result in ', backslash " will result in ", backslash \ will result in \.
 
  2. String can be objects.
 
