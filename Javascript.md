@@ -30,6 +30,7 @@
    1. JS Array is Object, the way to create an array: var newArray= [item1,item2,item3,...];
 
    2. Array Methods
+
       Convert array to string, array.toString().
 
       pop items out of an array, pop(), removes the **last** item of the array
@@ -45,6 +46,13 @@
       Merge arrays, array1.concat(array2, array3,...);
 
       Slice out a piece of array to a new array, slice(startIndex,endIndex), **endIndex is not included**. and endIndex is optional. 
+
+      Use Math.max(),Math.min() to find largest/smallest value in array. 
+
+
+**JS Regular Expression**
+ 
+    https://www.w3schools.com/jS/js_regexp.asp
 
       
   
