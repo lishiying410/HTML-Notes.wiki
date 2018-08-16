@@ -17,13 +17,13 @@
 
     lastIndexOf(), find the index of the **last** occurrence of a specific text in a string. 
 
-    For extracting string parts, slice(start, end), substring(start, end), substr(start, length).
+    For **replacing** string content, replace(contentNeedToBeReplaced, new content)
 
-    For replacing string content, replace(contentNeedToBeReplaced, new content)
+    For **extracting string parts**, slice(start, end), substring(start, end), substr(start, length).
 
-    For extracting string characters, charAt(position) returns the character at specific position, charCodeAt(position) returns the unicode of the character at specific position.
+    For **extracting string characters**, charAt(position) returns the character at specific position, charCodeAt(position) returns the unicode of the character at specific position.
 
-    Concert String to Array, split(separator)
+    Convert String to Array, split(separator)
 
 **JS Array:**, is Object
    var newArray= [item1,item2,item3,...];
