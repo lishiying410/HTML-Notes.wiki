@@ -23,7 +23,7 @@ The **basic structure** of HTML code, only the content in body tag will be showe
 
       c)src, defines the source of an image.
 
-      d)style, defines style attributes in HTML, format is style="property:value", property is CSS property,value is CSS value.  
+      d)style, defines style attributes in HTML, format is style="property:value", property is CSS property,value is CSS value. 
 
 
   **HTML elements**, examples:
@@ -34,6 +34,8 @@ The **basic structure** of HTML code, only the content in body tag will be showe
      `<p><b>bold text</b></p>`, formatting elements defined in` <p>`.
 
       c) quote sentence goes in `<q></q>` 
+   
+      e) `<pre>`, element defines preformatted text, text is displayed in a fixed-width font (usually Courier), and it preserves both spaces and line breaks
 
 
  **HTML comments**, `<!-- comment is here -->`
