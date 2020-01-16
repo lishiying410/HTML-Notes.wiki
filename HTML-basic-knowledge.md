@@ -35,8 +35,8 @@ The **basic structure** of HTML code, only the content in body tag will be showe
 
       c) quote sentence goes in `<q></q>` 
    
-      e) `<pre>`, element defines preformatted text, text is displayed in a fixed-width font (usually Courier), and it preserves both spaces and line breaks
-
+      d) `<pre>`, element defines preformatted text, text is displayed in a fixed-width font (usually Courier), and it preserves both spaces and line breaks
+      e) Image map, is an image with click-able areas, the idea is user should be able to perform different actions depending on where the image you click,like define a zoo map image, user can click different animals in the image to go to wiki page to get better understanding of the animals.
 
  **HTML comments**, `<!-- comment is here -->`
 
