@@ -150,6 +150,7 @@ HTML **iframe**, is used to display a web page inside a web page. The format is:
 The **`<noscript>`** tag in HTML, is displayed only when script is not supported or disabled in user browser,`<noscript>` can contains all elements in HTML `<body>` element.
 
 
+Responsive Web Design is about using HTML and CSS to automatically resize, hide, shrink, or enlarge, a website, to make it look good on all devices (desktops, tablets, and phones):
 
 HTML **entities**, reserved character in HTML must be replaced with entity characters.
           
